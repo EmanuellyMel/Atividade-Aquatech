@@ -1,0 +1,152 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* BODY */
+body {
+    background-color: #000;
+}
+
+.container {
+    width: 85%;
+    margin: 2%;
+    margin-left: 7%;
+    
+}
+
+.header {
+    background-color: #000;
+    border-bottom: 2px solid #00cfe8;
+    padding: 15px 0;
+}
+
+.header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.titulo {
+    color: #00cfe8;
+    font-weight: 500;
+}
+
+.navbar {
+    display: flex;
+    list-style: none;
+    gap: 18px;
+    align-items: center;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #d39c63;
+    font-size: 14px;
+}
+
+.navbar .agora a {
+    font-weight: bold;
+}
+/* BANNER (PARTE PRINCIPAL) */
+.banner {
+    height: 75vh;
+
+    background: url('../assets/imgs/bg-jelly-fish-para-home.png') no-repeat center;
+    background-size: cover;
+
+    display: flex;
+    align-items: center;
+}
+
+/* TEXTO DO BANNER */
+.banner .container {
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+
+.banner p {
+    color: white;
+    font-size: 40px;
+    width: 40%;
+    line-height: 1.2;
+}
+
+.banner span {
+    color: #00cfe8;
+    font-weight: bold;
+}
+
+/* SOCIAL (CAIXAS) */
+.social {
+    background-color: #fff;
+    padding: 40px 0;
+}
+
+.boxes {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+/* CADA BOX */
+.box1 {
+    width: 30%;
+    text-align: center;
+}
+
+.box1 h4 {
+    margin: 15px 0;
+    color:#f48ca7;
+}
+
+.box1 p {
+    font-size: 14px;
+    color: #555;
+}
+
+.box2{
+    width: 30%;
+    text-align: center;
+}
+
+.box2 h4 {
+    margin: 15px 0;
+    color: #f48ca7;
+}
+
+.box2 p {
+    font-size: 14px;
+    color: #555;
+}
+
+.box3{
+    width: 30%;
+    text-align: center;
+}
+
+.box3 h4 {
+    margin: 15px 0;
+    color: #f48ca7;
+}
+
+.box3 p {
+    font-size: 14px;
+    color: #555;
+}
+
+/* FOOTER */
+.footer {
+    background-color: #3bb3c3;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+}
+
+.version {
+    font-size: 12px;
+}
